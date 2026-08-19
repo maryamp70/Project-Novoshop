@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Novoshop</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <p>Novoshop | Product Page</p>
+    </header>
+
+    <main>
+      <div id="search">
+        <input type="text" id="search-product" placeholder="Search product" />
+
+        <div>
+          <button class="filter selected" data-filter="all">All</button>
+          <button class="filter" data-filter="tech">Tech</button>
+          <button class="filter" data-filter="clothing">Clothing</button>
+          <button class="filter" data-filter="health">Health</button>
+        </div>
+
+        <div id="search-price">
+          <input type="number" placeholder="Search price" />
+          <button>Search</button>
+        </div>
+      </div>
+      <div id="products">
+        <div class="product-item" data-category="tech">
+          <img src="./images/iphone.png" alt="" />
+          <p>Apple iphone 14 pro</p>
+          <span>$ 1499</span>
+        </div>
+        <div class="product-item" data-category="clothing">
+          <img src="./images/shoes.png" alt="" />
+          <p>Running shoes</p>
+          <span>$ 199</span>
+        </div>
+        <div class="product-item" data-category="tech">
+          <img src="./images/watch.png" alt="" />
+          <p>Apple watch</p>
+          <span>$ 399</span>
+        </div>
+        <div class="product-item" data-category="clothing">
+          <img src="./images/bag.png" alt="" />
+          <p>Backpack</p>
+          <span>$ 59</span>
+        </div>
+        <div class="product-item" data-category="health">
+          <img src="./images/shampoo.png" alt="" />
+          <p>Shampoo</p>
+          <span>$ 19</span>
+        </div>
+        <div class="product-item" data-category="health">
+          <img src="./images/cream.png" alt="" />
+          <p>Face cream</p>
+          <span>$ 15</span>
+        </div>
+        <div class="product-item" data-category="clothing">
+          <img src="./images/jacket.png" alt="" />
+          <p>Jacket</p>
+          <span>$ 129</span>
+        </div>
+        <div class="product-item" data-category="health">
+          <img src="./images/vitamin.png" alt="" />
+          <p>Vitamin E</p>
+          <span>$ 12</span>
+        </div>
+        <div class="product-item" data-category="tech">
+          <img src="./images/airpods.png" alt="" />
+          <p>Apple airpods</p>
+          <span>$ 149</span>
+        </div>
+      </div>
+    </main>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
